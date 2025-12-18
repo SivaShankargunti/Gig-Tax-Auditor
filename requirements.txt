@@ -16,7 +16,8 @@ beautifulsoup4
 wikipedia
 arxiv
 sentence_transformers
-google-generative-ai
+google-generativeai
+
 
 
 
