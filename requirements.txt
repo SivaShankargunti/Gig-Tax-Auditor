@@ -17,6 +17,8 @@ wikipedia
 arxiv
 sentence_transformers
 google-generativeai
+langchain-google-genai
+
 
 
 
